@@ -1,0 +1,37 @@
+# Build directories (colcon)
+build/
+install/
+log/
+
+# ROS / colcon artifacts
+*.pyc
+__pycache__/
+*.egg-info/
+colcon_*_COLCON_IGNORE
+
+# Gazebo simulation artifacts
+*.log
+*.bag
+*.bag.active
+*.db
+
+# Python
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Miscellaneous
+*.out
+*.tmp

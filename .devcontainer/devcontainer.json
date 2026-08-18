@@ -1,0 +1,19 @@
+{
+  "name": "ros2-jazzy-gazebo",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "runArgs": [
+    "--network=host",
+    "--gpus=all",
+    "--env=DISPLAY=${localEnv:DISPLAY}",
+    "--env=QT_X11_NO_MITSHM=1",
+    "--env=LIBGL_ALWAYS_INDIRECT=0"
+  ],
+  "mounts": [
+    "source=/tmp/.X11-unix,target=/tmp/.X11-unix,type=bind",
+    "source=${localEnv:HOME}/.Xauthority,target=/home/dev/.Xauthority,type=bind"
+  ],
+  "remoteUser": "dev",
+  "postCreateCommand": "sudo rosdep update"
+}
